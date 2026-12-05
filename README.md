@@ -62,5 +62,5 @@ Com a base remota ativa aparece "Dados sincronizados da base remota".
 e compile com `-PdataUrl=http://10.0.2.2:8765/dados-categorias-ahp-topsis.json`.
 
 Os nomes de produtos e fabricantes do dataset são fictícios e os valores são ilustrativos.
-As fotos (`imageUrl`) são imagens ilustrativas do [Unsplash](https://unsplash.com/license),
-de uso livre; elas não retratam os produtos fictícios.
+As fotos (`imageUrl`) são imagens ilustrativas
+
