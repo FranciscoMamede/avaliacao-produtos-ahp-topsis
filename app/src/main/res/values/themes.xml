@@ -1,5 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <color name="brand_navy">#0B1730</color>
+    <color name="background">#F5F7F5</color>
 
-    <style name="Theme.Ahptopsisproductevaluation" parent="android:Theme.Material.Light.NoActionBar" />
+    <!-- Fundo da janela igual ao da splash, para não piscar na abertura -->
+    <style name="Theme.DecidePlus" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/brand_navy</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
 </resources>
